@@ -3,7 +3,8 @@
 # **Base**
 ## Output 
 
-#### Base form
+**Base form**  
+
 `print()`
 #### Example
 `print("Hello World!")` => `Hello World!`
