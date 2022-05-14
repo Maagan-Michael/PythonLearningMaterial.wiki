@@ -1,7 +1,7 @@
 # MM Python cheat sheet
 
 # **Base**
-#### **Output** 
+## Output 
 
 #### Base form
 `print()`
