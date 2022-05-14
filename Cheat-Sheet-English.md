@@ -227,4 +227,97 @@ print(sum_of_list)
 these are 3 useful functions you can use on a list
 
 ## other methods for lists
-[Medthods for lists](https://www.programiz.com/python-programming/methods/list)
+[Medthods for lists](https://www.programiz.com/python-programming/methods/list)  
+  
+# **Loops**
+## while loop
+**Base Form**   
+```python
+while <boolean condition> :  
+    <code>
+```
+
+**Example**  
+
+```python  
+i = 0 
+while i < 5:  
+    print(i)
+    i += 1
+```
+`0`  
+`1`  
+`2`  
+`3`  
+`4`  
+
+**Explanation**   
+
+while loops are used when we don't know the number of times it will repeat. for example the game "snake" is using a while loop and the condition for the game to be over is if you hit yourself
+
+## for loop
+**Base Form**   
+```python
+for variable in iterable :  
+    <code>
+```
+**Example**  
+
+```python
+ls = [1,2,"Tom", 5]
+for i in ls:  
+    print(i)
+```
+`1`  
+`2`  
+`Tom`  
+`5`   
+  
+```python
+
+for i in range(5):  
+    print(i)
+```
+`0`  
+`1`  
+`2`  
+`3`  
+`4`  
+
+**Explanation**  
+for loops are used when the number of iterations is known before entering the loop. For example printing all the kids names from a list. Can be used with range(START, END, STEP)
+
+
+## range()
+**Base Form**   
+range(START, END, STEP)
+
+**Example**  
+
+```python
+for i in range(5,10):  
+    print(i)
+```
+`5`  
+`6`  
+`7`  
+`8`  
+`9`  
+  
+```python
+for i in range(5,0,-1):  
+    print(i)
+```
+`5`  
+`4`  
+`3`  
+`2`  
+`1`  
+
+
+
+**Explanation**  
+The range() function is typically used to create an iterable( simillar to a list) of numbers.
+START => what number to start the iterable
+END => what number to stop the iterable( stops one number before END, e.g range(1,5) stops at 4)
+STEP =>  specifying the incrementation. Default is 1
