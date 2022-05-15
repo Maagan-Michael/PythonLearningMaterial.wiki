@@ -147,7 +147,7 @@ Conditions allow running certain code under certain conditions.
 ## Adding\Removing an object from a list
 **Base Form**   
 
-`list.append()`
+`list.append()`  
 `list.pop()`  
 
 **Example**  
@@ -175,7 +175,7 @@ print(ls)
 ## Sorting a list
 **Base Form**   
 
-`list.sort()`
+`list.sort()`  
 `sorted(list)`  
 
 **Example**  
@@ -198,13 +198,13 @@ print(ls)
 
 **Explanation**  
 
-When you dont need the original list order use sort(). if you do need it, use sorted() and put the sorted list in a new variable
+When the original list order is unneeded use sort(). If it's required, use sorted() and assign the sorted list to a new variable.
 
-## SUM/MIN/MAX values from a list
+## Sum/Min/Max values from a list
 **Base Form**   
 
-`sum(list)`
-`min(list)`
+`sum(list)`  
+`min(list)`  
 `max(list)`
 
 **Example**  
@@ -218,16 +218,16 @@ print(max_number)
 print(min_number)
 print(sum_of_list)
 ```
-51  
--1  
-72  
+`51`  
+`-1`  
+`72`
 
 **Explanation**  
 
 these are 3 useful functions you can use on a list
 
 ## other methods for lists
-[Medthods for lists](https://www.programiz.com/python-programming/methods/list)  
+[Methods for lists](https://www.programiz.com/python-programming/methods/list)  
   
 # **Loops**
 ## while loop
@@ -258,7 +258,7 @@ while loops are used when we don't know the number of times it will repeat. for 
 ## for loop
 **Base Form**   
 ```python
-for variable in iterable :  
+for variable in iterable:  
     <code>
 ```
 **Example**  
@@ -275,7 +275,7 @@ for i in ls:
   
 ```python
 
-for i in range(5):  
+for i in range(5):
     print(i)
 ```
 `0`  
@@ -317,7 +317,7 @@ for i in range(5,0,-1):
 
 
 **Explanation**  
-The range() function is typically used to create an iterable( simillar to a list) of numbers.
-START => what number to start the iterable
-END => what number to stop the iterable( stops one number before END, e.g range(1,5) stops at 4)
-STEP =>  specifying the incrementation. Default is 1
+The range() function is typically used to create an iterable (similar to a list) of numbers.  
+START => what number to start the iterable.  
+END => what number to stop the iterable (stops one number before END, e.g range(1,5) stops at 4).  
+STEP =>  specifying the incrementation. Default is 1.
