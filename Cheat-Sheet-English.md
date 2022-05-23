@@ -314,10 +314,143 @@ for i in range(5,0,-1):
 `2`  
 `1`  
 
-
-
 **Explanation**  
 The range() function is typically used to create an iterable (similar to a list) of numbers.  
 START => what number to start the iterable.  
 END => what number to stop the iterable (stops one number before END, e.g range(1,5) stops at 4).  
 STEP =>  specifying the incrementation. Default is 1.
+
+
+# **Dictionary**
+## dict
+**Base Form**  
+
+```json
+{"key":"value"}
+```
+
+**Example**  
+
+```python
+fruits = {"Apple": 5,
+"Orange": 4}
+
+print(fruits['Apple'])
+```
+
+**Explanation**  
+`dict` usually consists of some sort of key-value relation while the first part (left) represents  
+the key while the last part (right) represents the value, several items can be presented as long  
+as these are separated with a comma, for integer/float/double/boolean the quotes are not mandatory. 
+Remember this is only a simplest form of list.
+
+## Nested dict
+**Base Form**  
+
+```json
+{"key":
+    {"key":"value"}
+}
+```
+
+**Examples**  
+
+```python
+movies = {"Titanic": 
+    {"Release Date": 1997,
+    "Actors": ["Leonardo DiCaprio", "Kate Winslet"],
+    "Watched": False},
+"Forest Gump":
+    {"Release Date": 1994,
+    "Actors": ["Tom Hanks", "Robin Wright"],
+    "Watched": True}}
+
+print(movies["Forest Gump"]["Release Date"]) # Print the year Forest Gump was released
+print(movies["Titanic"]["Actors"][1]) # Print the second actor (or actress) from the movie
+```
+`1994`  
+`Kate Winslet`  
+
+```python
+print(movies.keys())
+```
+`dict_keys(['Titanic', 'Forest Gump'])`  
+
+```python
+print(movies.values())
+```
+`dict_values([{'Release Date': '1997', 'Actors': ['Leonardo DiCaprio', 'Kate Winslet']}, {'Release Date': '1994', 'Actors': ['Tom Hanks', 'Robin Wright']}])`  
+
+```python
+print(movies.items())
+```
+`dict_items([('Titanic', {'Release Date': '1997', 'Actors': ['Leonardo DiCaprio', 'Kate Winslet']}), ('Forest Gump', {'Release Date': '1994', 'Actors': ['Tom Hanks', 'Robin Wright']})])`  
+
+```python
+for movie in movies:
+    print(movie, "was released in", movies[movie]["Release Date"])
+```
+`Titanic was released in 1997`  
+`Forest Gump was released in 1994`  
+
+```python
+for key, value in movies.items():
+    if value["Watched"]:
+        print(f"You watched {key}")
+```
+`You watched Forest Gump`  
+
+```python
+removed = movies.pop("Titanic")
+print(f"You removed the the object with these values: %s" % removed)
+print(movies)
+```
+`You removed the the object with these values: {'Release Date': '1997', 'Actors': ['Leonardo DiCaprio', 'Kate Winslet'], 'Watched': True}`  
+`{'Forest Gump': {'Release Date': '1994', 'Actors': ['Tom Hanks', 'Robin Wright'], 'Watched': True}}`
+
+**Explanation**  
+A nested `dict` allows nesting several items (mixed) as a value for a certain key, the following  
+example shows how to make a movie list with several details about each movie and the ability to  
+ask for specific value from the provided details.  
+`keys()` - Print a view object of the keys (names of the movies available).  
+`values()` - Print a view object of the values (all the details about the movie but not the name).  
+`items()` - Print a view object of all the dictionary items in tuples (key, value).  
+The last 2 examples before pop are about looping through a dictionary to display desired results, the first  
+loop will show the released date according to the data in the dictionary while parsing the dictionary itself,  
+while the second example treats the objects in the dictionary as a dual tuple that expands to 2 params.  
+`pop()` - Removes and returns an element from a dictionary having the given key.
+
+# **Files**
+## Read
+**Base Form**  
+```python
+with open('somefile.txt') as f:
+    lines = f.readlines()
+```
+**Explanation**  
+The lines read from the `somefile.txt` file will be added to the `f` parameter as list of strings,  
+the easiest way to approach this list would be by using some sort of loop (while\for).
+
+
+## Write
+**Base Form**  
+```python
+lines = ['Hello', 'World']
+with open('somefile.txt', 'w') as f:
+    for line in lines:
+        f.write(line)
+        f.write('\n')
+```
+
+**Example**  
+```python
+lines = ['Titanic', 'Forest Gump']
+with open('movies.txt', 'w') as f:
+    for line in lines:
+        f.write(line)
+        f.write('\n')
+```
+
+**Explanation**  
+The lines from the `lines` parameter are written to the `movies.txt` file represented by the `f`  
+parameter so the `.write()` function is actually performed on `f` and `\n` is being added after every line.
