@@ -99,13 +99,13 @@ Count occurences of substring inside another string.
 ## Boolean (bool) values
 **Base Form**  
 
-`False`\ `True`  
+`False` / `True`  
 
 **Example**  
 
-`number1 >` \ `<` \ `>=` \ `<=`\ `==` \ `!=` `number2`  
-`item in list`\ `string`  
-`item not in list`\ `string`  
+`number1 >` / `<` / `>=` / `<=` / `==` / `!= number2`  
+`item in list` / `string`  
+`item not in list` / `string`  
 `True and False == False`  
 `True and True == True`  
 `True or False == True`  
@@ -129,7 +129,7 @@ else:
 **Example**  
 
 ```python
-# condition1\condition2 are Boolean
+# condition1/condition2 are Boolean
 
 if condition1:
     this will run only if condition1 is True
@@ -144,7 +144,7 @@ else:
 Conditions allow running certain code under certain conditions.
 
 # **Lists**
-## Adding\Removing an object from a list
+## Adding/Removing an object from a list
 **Base Form**   
 
 `list.append()`  
@@ -429,7 +429,7 @@ with open('somefile.txt') as f:
 ```
 **Explanation**  
 The lines read from the `somefile.txt` file will be added to the `f` parameter as list of strings,  
-the easiest way to approach this list would be by using some sort of loop (while\for).
+the easiest way to approach this list would be by using some sort of loop (while/for).
 
 
 ## Write
