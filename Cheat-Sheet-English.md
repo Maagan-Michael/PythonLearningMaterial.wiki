@@ -454,3 +454,36 @@ with open('movies.txt', 'w') as f:
 **Explanation**  
 The lines from the `lines` parameter are written to the `movies.txt` file represented by the `f`  
 parameter so the `.write()` function is actually performed on `f` and `\n` is being added after every line.
+
+
+# **Requests**
+## Fetching data
+**Base Form**
+> **Warning**
+> Requests might not be part of the Python basic package and will require installing via `pip`
+```python
+import requests
+
+print(requests.get('https://w3schools.com/python/demopage.htm').text)
+```
+
+**Example**
+```python
+import requests
+
+
+def print_israel_uni(api):
+     result=requests.get(url=api,verify=False)
+     data=result.json()
+     names=data
+     for n in names:
+          print(n['name']) 
+ 
+
+api='http://universities.hipolabs.com/search?country=Israel'
+print_israel_uni(api)
+```
+
+**Explanation**
+The `requests` module allows fetching information from HTTP(S) services such as
+REST APIs and HTML pages.
