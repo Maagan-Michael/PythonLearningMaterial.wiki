@@ -484,6 +484,6 @@ api='http://universities.hipolabs.com/search?country=Israel'
 print_israel_uni(api)
 ```
 
-**Explanation**
+**Explanation**  
 The `requests` module allows fetching information from HTTP(S) services such as
 REST APIs and HTML pages.
