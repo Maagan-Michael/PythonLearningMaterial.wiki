@@ -61,6 +61,29 @@ Some string slicing techniques. works for lists, tuples and sets aswell
 [:END:] Represents the pointer location to end with, negative numbers are counted from the end.  
 [::STEP] Represents the number of places for a step, negative numbers are reversing the order.  
 
+## String Length
+**Base Form**   
+
+<div dir="ltr">
+
+`len()`  
+ 
+</div>
+
+**Example**    
+
+<div dir="ltr">
+
+`len("hello")` => `5`  
+`len("Hello World")` => `11`  
+
+</div>
+
+**Explanation**    
+ 
+counting the number of letters (including spaces) in the string and returning the length as int.
+
+
 ## String casing manipulation
 **Base Form**  
 
