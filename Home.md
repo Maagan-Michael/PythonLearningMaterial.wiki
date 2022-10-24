@@ -1,1 +1,2 @@
-Welcome to the PythonLearningMaterial wiki!
+# [cheat sheet - english](https://github.com/Maagan-Michael/PythonLearningMaterial/wiki/Cheat-Sheet-English)
+# [שליף עברית](https://github.com/Maagan-Michael/PythonLearningMaterial/wiki/%D7%A9%D7%9C%D7%99%D7%A3-%D7%A2%D7%91%D7%A8%D7%99%D7%AA)
